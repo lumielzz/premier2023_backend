@@ -1,4 +1,4 @@
-package com.pl.premier_zone.ENTITYS;
+package com.pl.premier_zone.ENTITIES;
 
 import jakarta.persistence.*;
 
